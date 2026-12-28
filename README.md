@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:29231D,100:A87D45&height=145&section=header&text=Manik%20Gandhi&fontSize=38&fontColor=FFFFFF&fontAlignY=47&desc=AI%2FML%20%26%20SOFTWARE%20ENGINEERING&descSize=14&descAlignY=70" alt="Manik Gandhi — AI/ML and Software Engineering" width="100%" />
+<img src="./profile-banner.svg" alt="Manik Gandhi — AI/ML and Software Engineering" width="100%" />
 
 **AI/ML & Software Engineering | Computer Science Undergraduate**
 
