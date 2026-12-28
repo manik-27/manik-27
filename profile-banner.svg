@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="180" viewBox="0 0 960 180" role="img" aria-labelledby="title desc">
+<title id="title">Manik Gandhi</title><desc id="desc">AI/ML and software engineering, DSCE 2028</desc>
+<rect width="960" height="180" rx="12" fill="#24201b"/>
+<rect x="24" y="24" width="912" height="132" rx="5" fill="none" stroke="#B28A49" stroke-width="1"/>
+<path d="M720 0L600 180M780 0L660 180M840 0L720 180M900 0L780 180M960 0L840 180" stroke="#B28A49" stroke-opacity=".12" stroke-width="1"/>
+<circle cx="850" cy="90" r="49" fill="none" stroke="#A87D45" stroke-width="1"/><text x="850" y="101" text-anchor="middle" font-family="Georgia, serif" font-size="35" fill="#E7D6B4">MG.</text>
+<text x="54" y="51" font-family="Arial, sans-serif" font-size="12" font-weight="bold" letter-spacing="3" fill="#D1A968">BENGALURU · DSCE 2028</text>
+<text x="52" y="105" font-family="Georgia, serif" font-size="49" font-weight="bold" fill="#F8F2E8">Manik Gandhi.</text>
+<text x="55" y="137" font-family="Arial, sans-serif" font-size="15" letter-spacing="1.3" fill="#E1C59B">AI/ML · SOFTWARE ENGINEERING · GENERATIVE AI</text>
+</svg>
