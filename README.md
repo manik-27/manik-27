@@ -26,10 +26,10 @@ I'm a B.E. Computer Science and Engineering undergraduate at Dayananda Sagar Col
 | :--- | :--- |
 | **Programming** | <img src="https://skillicons.dev/icons?i=py,c,cpp,java,js,ts&theme=dark" alt="Python, C, C++, Java, JavaScript and TypeScript" height="40" /> <br/> Python · C · C++ · Java · JavaScript · TypeScript · SQL |
 | **AI & retrieval** | Hybrid retrieval · RAG evaluation · BM25 · MiniLM · TinyRoBERTa · AI safety probes |
-| **Web & APIs** | <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi&theme=dark" alt="React, Next.js, Node.js and FastAPI" height="40" /> <br/> React · Next.js · Node.js · FastAPI · REST APIs |
+| **Web & APIs** | <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi&theme=dark" alt="React, Next.js, Node.js and FastAPI" height="40" /> <br/> React · Next.js · Node.js · FastAPI · REST APIs · Mobile application development (team project) |
 | **Data & security** | <img src="https://skillicons.dev/icons?i=postgres,sqlite,redis&theme=dark" alt="PostgreSQL, SQLite and Redis" height="40" /> <br/> PostgreSQL · SQLite · Redis · Scoped access · Audit logs |
 | **Engineering & testing** | <img src="https://skillicons.dev/icons?i=git,github,githubactions&theme=dark" alt="Git, GitHub and GitHub Actions" height="40" /> <br/> Git · GitHub Actions · Pytest · Playwright · API testing |
-| **Learning** | <img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" alt="PyTorch and scikit-learn" height="40" /> <br/> Machine learning · Deep learning · GenAI · NLP · LLMs · Agentic AI · PyTorch · scikit-learn · Mobile application development |
+| **Learning** | <img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" alt="PyTorch and scikit-learn" height="40" /> <br/> Machine learning · Deep learning · GenAI · NLP · LLMs · Agentic AI · PyTorch · scikit-learn |
 
 ## Selected projects
 
