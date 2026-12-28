@@ -6,7 +6,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3200&pause=1200&color=B28A49&center=true&vCenter=true&width=680&lines=AI%2FML%20%2B%20Software%20Engineering;CSE%20Undergraduate%20at%20DSCE%20%7C%20Class%20of%202028;Building%20reliable%20AI%20and%20practical%20full-stack%20systems" alt="AI/ML and Software Engineering · DSCE 2028 · Reliable AI and full-stack systems" width="670" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-4D3A20?style=for-the-badge&logo=vercel&logoColor=white)](https://manik-gandhi-27.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-263E58?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manikgandhi/) [![Email](https://img.shields.io/badge/Email-8B6641?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manikgandhi.work@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-222222?style=for-the-badge&logo=github&logoColor=white)](https://github.com/manik-27)
+[![Portfolio](https://img.shields.io/badge/Portfolio-4D3A20?style=for-the-badge&logo=vercel&logoColor=white)](https://manikgandhi.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-263E58?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manikgandhi/) [![Email](https://img.shields.io/badge/Email-8B6641?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manikgandhi.work@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-222222?style=for-the-badge&logo=github&logoColor=white)](https://github.com/manik-27)
 
 </div>
 
@@ -35,9 +35,9 @@ I'm a B.E. Computer Science and Engineering undergraduate at Dayananda Sagar Col
 
 | Project | Engineering highlights | Explore |
 | :--- | :--- | :--- |
-| **ThelaLive** <br/> Hyperlocal street-vendor marketplace | Customer, vendor and admin workspaces; real database, reservations, OTP handoff, PWA, and vendor discovery. Last-unit concurrency test: one successful hold across 32 attempts. | [Live app](https://thelalive.vercel.app/) · [Demo](https://manik-27.github.io/ThelaLive/) · [Source](https://github.com/manik-27/ThelaLive) · [Case study](https://manik-gandhi-27.vercel.app/projects/thelalive) |
-| **RAGBench** <br/> AI retrieval evaluation & reliability platform | Hybrid retrieval, answer evaluation, benchmark comparison, regression quality gate; 49 automated tests and 395 held-out benchmark cases. | [Live demo](https://ragbench-manik-27.coypersimmon2048.chatgpt.site/) · [Source](https://github.com/manik-27/RAGBench) · [Case study](https://manik-gandhi-27.vercel.app/projects/ragbench) |
-| **AgentTrust** <br/> AI agent identity & access platform | Ed25519 identity, scoped tokens, revocation, audit records, risk monitoring and human approval workflows; 72 backend tests passed locally. Public demo uses isolated fictional agents. | [Live sandbox](https://agenttrust-manik-27.coypersimmon2048.chatgpt.site/) · [Source](https://github.com/manik-27/AgentTrust) · [Case study](https://manik-gandhi-27.vercel.app/projects/agenttrust) |
+| **ThelaLive** <br/> Hyperlocal street-vendor marketplace | Customer, vendor and admin workspaces; real database, reservations, OTP handoff, PWA, and vendor discovery. Last-unit concurrency test: one successful hold across 32 attempts. | [Live app](https://thelalive.vercel.app/) · [Demo](https://manik-27.github.io/ThelaLive/) · [Source](https://github.com/manik-27/ThelaLive) · [Case study](https://manikgandhi.vercel.app/projects/thelalive) |
+| **RAGBench** <br/> AI retrieval evaluation & reliability platform | Hybrid retrieval, answer evaluation, benchmark comparison, regression quality gate; 49 automated tests and 395 held-out benchmark cases. | [Live demo](https://ragbench-manik-27.coypersimmon2048.chatgpt.site/) · [Source](https://github.com/manik-27/RAGBench) · [Case study](https://manikgandhi.vercel.app/projects/ragbench) |
+| **AgentTrust** <br/> AI agent identity & access platform | Ed25519 identity, scoped tokens, revocation, audit records, risk monitoring and human approval workflows; 72 backend tests passed locally. Public demo uses isolated fictional agents. | [Live sandbox](https://agenttrust-manik-27.coypersimmon2048.chatgpt.site/) · [Source](https://github.com/manik-27/AgentTrust) · [Case study](https://manikgandhi.vercel.app/projects/agenttrust) |
 
 ## Engineering evidence
 
@@ -53,6 +53,6 @@ I'm a B.E. Computer Science and Engineering undergraduate at Dayananda Sagar Col
 
 <div align="center">
 
-[**Explore my portfolio →**](https://manik-gandhi-27.vercel.app/) &nbsp; | &nbsp; [Connect on LinkedIn](https://www.linkedin.com/in/manikgandhi/)
+[**Explore my portfolio →**](https://manikgandhi.vercel.app/) &nbsp; | &nbsp; [Connect on LinkedIn](https://www.linkedin.com/in/manikgandhi/)
 
 </div>
